@@ -16,4 +16,4 @@ jobs:
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://cyborgmachine.dev/rss.xml"
-          max_post_count: 5
+          max_post_count: 3
