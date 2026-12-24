@@ -11,9 +11,9 @@ Full-stack developer building **AI agents, LLM automations** and the self-hosted
 
 #### Latest writing
 <!-- BLOG-POST-LIST:START -->
+- [Your Files May Contain Hidden Code](https://cyborgmachine.dev/writing/your-files-may-contain-hidden-code)
 - [What Not to Share With AI Chatbots: Privacy Checklist](https://cyborgmachine.dev/writing/ai-chatbot-privacy-what-not-to-share)
 - [Content Security Policy in Next.js: Why Nonces Break ISR and What to Do Instead](https://cyborgmachine.dev/writing/content-security-policy-in-next-js-why-nonces-break-isr-what-to-do-instead)
-- [How I Built a Complete OG Image System in Next.js Without Vercel](https://cyborgmachine.dev/writing/how-i-built-a-complete-og-image-system-in-next-js-without-vercel)
 <!-- BLOG-POST-LIST:END -->
 More at [cyborgmachine.dev](https://cyborgmachine.dev/writing)
 
