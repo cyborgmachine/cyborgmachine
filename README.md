@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://cyborgmachine.dev"><img src="assets/banner.png" width="846" alt="I build software, ship it and make sure it keeps working."></a>
+  <a href="https://cyborgmachine.dev/?utm_source=github"><img src="assets/banner.png" width="846" alt="I build software, ship it and make sure it keeps working."></a>
 </p>
 
 <p align="center">
-  <a href="https://cyborgmachine.dev"><img src="assets/button-website.png" height="40" alt="cyborgmachine.dev"></a>
-  <a href="https://cyborgmachine.dev/writing"><img src="assets/button-articles.png" height="40" alt="Articles"></a>
+  <a href="https://cyborgmachine.dev/?utm_source=github"><img src="assets/button-website.png" height="40" alt="cyborgmachine.dev"></a>
+  <a href="https://cyborgmachine.dev/writing?utm_source=github"><img src="assets/button-articles.png" height="40" alt="Articles"></a>
   <a href="https://dev.to/cyborgmachine"><img src="assets/button-devto.png" height="40" alt="dev.to"></a>
   <a href="https://www.reddit.com/user/cyborgmachine_dev/"><img src="assets/button-reddit.png" height="40" alt="Reddit"></a>
-  <a href="https://cyborgmachine.dev/about"><img src="assets/button-contact.png" height="40" alt="Write to me"></a>
+  <a href="https://cyborgmachine.dev/about?utm_source=github"><img src="assets/button-contact.png" height="40" alt="Write to me"></a>
 </p>
 
 I'm a full-stack developer. I build AI agents and automations that work with real data and tools, and I approve every important change they make.
@@ -35,16 +35,16 @@ My projects include a WordPress plugin, a server monitor and a desktop widget fo
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://cyborgmachine.dev/projects/cyborgtasks"><img src="assets/project-cyborgtasks.png" width="400" alt="CyborgTasks"></a>
+      <a href="https://cyborgmachine.dev/projects/cyborgtasks?utm_source=github"><img src="assets/project-cyborgtasks.png" width="400" alt="CyborgTasks"></a>
       <br><b>CyborgTasks</b><br>
       A small, free to-do widget for the Windows desktop. Rust, Tauri, React.<br><br>
-      <a href="https://cyborgmachine.dev/projects/cyborgtasks">Project page</a> · <a href="https://github.com/cyborgmachine/CyborgTasks-Releases">Download</a>
+      <a href="https://cyborgmachine.dev/projects/cyborgtasks?utm_source=github">Project page</a> · <a href="https://github.com/cyborgmachine/CyborgTasks-Releases">Download</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://cyborgmachine.dev/projects/realestate"><img src="assets/project-realestate.png" width="400" alt="Realestate"></a>
+      <a href="https://cyborgmachine.dev/projects/realestate?utm_source=github"><img src="assets/project-realestate.png" width="400" alt="Realestate"></a>
       <br><b>Realestate</b><br>
       A demo apartment catalog for Kyiv with a Telegram bot that searches by text or voice.<br><br>
-      <a href="https://cyborgmachine.dev/projects/realestate">Project page</a>
+      <a href="https://cyborgmachine.dev/projects/realestate?utm_source=github">Project page</a>
     </td>
   </tr>
 </table>
@@ -57,7 +57,7 @@ My projects include a WordPress plugin, a server monitor and a desktop widget fo
 - [Content Security Policy in Next.js: Why Nonces Break ISR and What to Do Instead](https://cyborgmachine.dev/writing/content-security-policy-in-next-js-why-nonces-break-isr-what-to-do-instead)
 <!-- BLOG-POST-LIST:END -->
 
-[All articles](https://cyborgmachine.dev/writing)
+[All articles](https://cyborgmachine.dev/writing?utm_source=github)
 
 ### What I work with
 
