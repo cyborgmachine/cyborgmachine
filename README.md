@@ -52,9 +52,9 @@ My projects include a WordPress plugin, a server monitor and a desktop widget fo
 ### Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [I Built a Desktop Task Widget for Windows with Tauri](https://cyborgmachine.dev/writing/tauri-desktop-widget-windows)
 - [Your Files May Contain Hidden Code](https://cyborgmachine.dev/writing/your-files-may-contain-hidden-code)
 - [What Not to Share With AI Chatbots: Privacy Checklist](https://cyborgmachine.dev/writing/ai-chatbot-privacy-what-not-to-share)
-- [Content Security Policy in Next.js: Why Nonces Break ISR and What to Do Instead](https://cyborgmachine.dev/writing/content-security-policy-in-next-js-why-nonces-break-isr-what-to-do-instead)
 <!-- BLOG-POST-LIST:END -->
 
 [All articles](https://cyborgmachine.dev/writing?utm_source=github)
