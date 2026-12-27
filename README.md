@@ -1,24 +1,72 @@
-### Hi, I'm cyborgmachine
+<p align="center">
+  <a href="https://cyborgmachine.dev"><img src="assets/banner.png" width="846" alt="I build software, ship it and make sure it keeps working."></a>
+</p>
 
-Full-stack developer building **AI agents, LLM automations** and the self-hosted infrastructure they run on.
+<p align="center">
+  <a href="https://cyborgmachine.dev"><img src="assets/button-website.png" height="40" alt="cyborgmachine.dev"></a>
+  <a href="https://cyborgmachine.dev/writing"><img src="assets/button-articles.png" height="40" alt="Articles"></a>
+  <a href="https://dev.to/cyborgmachine"><img src="assets/button-devto.png" height="40" alt="dev.to"></a>
+  <a href="https://www.reddit.com/user/cyborgmachine_dev/"><img src="assets/button-reddit.png" height="40" alt="Reddit"></a>
+  <a href="https://cyborgmachine.dev/about"><img src="assets/button-contact.png" height="40" alt="Write to me"></a>
+</p>
 
-#### Building
+I'm a full-stack developer. I build AI agents and automations that work with real data and tools, and I approve every important change they make.
 
-- **Skrybar Cloud** (private): SEO data from multiple sources in one place, with AI agents that act through MCP under human approval.
-- **[Skrybar Translate](https://skrybar.com)**: a WordPress translation plugin with free and paid AI tiers. ([WordPress.org](https://wordpress.org/plugins/skrybar-translate/))
-- **[Moon Watcher](https://github.com/cyborgmachine/moon-watcher)**: a lightweight self-hosted VPS monitor for sites, containers, host resources and domain expiry, with Telegram alerts. Python, MIT.
-- **[Realestate demo](https://cyborgmachine.dev/projects/realestate)**: a bilingual apartment catalog plus a Telegram bot with an AI agent that searches listings from text or voice messages.
+My projects include a WordPress plugin, a server monitor and a desktop widget for Windows. I like trying new technologies and running experiments, then putting what works into new tools.
 
-#### Latest writing
+**Open to freelance and full-time work.**
+
+### Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://skrybar.com"><img src="assets/project-skrybar-translate.png" width="400" alt="Skrybar Translate"></a>
+      <br><b>Skrybar Translate</b><br>
+      A WordPress translation plugin with free and paid AI tiers.<br><br>
+      <a href="https://skrybar.com">skrybar.com</a> · <a href="https://wordpress.org/plugins/skrybar-translate/">wordpress.org</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/cyborgmachine/moon-watcher"><img src="assets/project-moon-watcher.png" width="400" alt="Moon Watcher"></a>
+      <br><b>Moon Watcher</b><br>
+      A lightweight self-hosted monitor for small VPS servers, with Telegram alerts. Python, MIT.<br><br>
+      <a href="https://github.com/cyborgmachine/moon-watcher">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://cyborgmachine.dev/projects/cyborgtasks"><img src="assets/project-cyborgtasks.png" width="400" alt="CyborgTasks"></a>
+      <br><b>CyborgTasks</b><br>
+      A small, free to-do widget for the Windows desktop. Rust, Tauri, React.<br><br>
+      <a href="https://cyborgmachine.dev/projects/cyborgtasks">Project page</a> · <a href="https://github.com/cyborgmachine/CyborgTasks-Releases">Download</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cyborgmachine.dev/projects/realestate"><img src="assets/project-realestate.png" width="400" alt="Realestate"></a>
+      <br><b>Realestate</b><br>
+      A demo apartment catalog for Kyiv with a Telegram bot that searches by text or voice.<br><br>
+      <a href="https://cyborgmachine.dev/projects/realestate">Project page</a>
+    </td>
+  </tr>
+</table>
+
+### Latest articles
+
 <!-- BLOG-POST-LIST:START -->
 - [Your Files May Contain Hidden Code](https://cyborgmachine.dev/writing/your-files-may-contain-hidden-code)
 - [What Not to Share With AI Chatbots: Privacy Checklist](https://cyborgmachine.dev/writing/ai-chatbot-privacy-what-not-to-share)
 - [Content Security Policy in Next.js: Why Nonces Break ISR and What to Do Instead](https://cyborgmachine.dev/writing/content-security-policy-in-next-js-why-nonces-break-isr-what-to-do-instead)
 <!-- BLOG-POST-LIST:END -->
-More at [cyborgmachine.dev](https://cyborgmachine.dev/writing)
 
-#### Stack
-`Python` `FastAPI` `PHP` `Node.js` `Next.js` `React` `TypeScript` `Payload CMS` `WordPress` `MCP` `Claude Code` `Ollama` `Docker` `Podman` `Cloudflare` `PostgreSQL`
+[All articles](https://cyborgmachine.dev/writing)
 
-#### Find me
-[cyborgmachine.dev](https://cyborgmachine.dev) · [dev.to](https://dev.to/cyborgmachine) · [Reddit](https://www.reddit.com/user/cyborgmachine_dev/)
+### What I work with
+
+<table>
+  <tr><td><b>AI</b></td><td><code>AI agents</code> <code>MCP</code> <code>tool calling</code> <code>LLM workflows</code></td></tr>
+  <tr><td><b>Local LLM</b></td><td><code>Ollama</code> <code>LM Studio</code></td></tr>
+  <tr><td><b>Backend</b></td><td><code>Python</code> <code>Node.js</code> <code>PostgreSQL</code></td></tr>
+  <tr><td><b>Frontend</b></td><td><code>Next.js</code> <code>React</code> <code>TypeScript</code></td></tr>
+  <tr><td><b>CMS</b></td><td><code>Payload CMS</code> <code>WordPress</code></td></tr>
+  <tr><td><b>Desktop</b></td><td><code>Rust</code> <code>Tauri</code></td></tr>
+  <tr><td><b>Infra &amp; security</b></td><td><code>Docker</code> <code>Podman</code> <code>Cloudflare</code> <code>CSP</code> <code>TLS</code></td></tr>
+</table>
