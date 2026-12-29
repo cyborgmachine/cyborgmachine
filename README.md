@@ -23,14 +23,14 @@ My projects include a WordPress plugin, a server monitor and a desktop widget fo
     <td width="50%" valign="top">
       <a href="https://skrybar.com"><img src="assets/project-skrybar-translate.png" width="400" alt="Skrybar Translate"></a>
       <br><b>Skrybar Translate</b><br>
-      A WordPress translation plugin with free and paid AI tiers.<br><br>
-      <a href="https://skrybar.com">skrybar.com</a> · <a href="https://wordpress.org/plugins/skrybar-translate/">wordpress.org</a>
+      One-click translation for WordPress. Pick a language, and the translated post is saved as a draft for your review. Free, with a paid Pro add-on.<br><br>
+      <a href="https://cyborgmachine.dev/projects/skrybar-translate?utm_source=github">Project page</a> · <a href="https://skrybar.com">skrybar.com</a> · <a href="https://wordpress.org/plugins/skrybar-translate/">wordpress.org</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/cyborgmachine/moon-watcher"><img src="assets/project-moon-watcher.png" width="400" alt="Moon Watcher"></a>
       <br><b>Moon Watcher</b><br>
-      A lightweight self-hosted monitor for small VPS servers, with Telegram alerts. Python, MIT.<br><br>
-      <a href="https://github.com/cyborgmachine/moon-watcher">Source code</a>
+      Site and server monitoring in Telegram. The bot messages you when a website, domain, container or server has a problem, and again when it’s back.<br><br>
+      <a href="https://cyborgmachine.dev/projects/moon-watcher?utm_source=github">Project page</a> · <a href="https://github.com/cyborgmachine/moon-watcher">Source code</a>
     </td>
   </tr>
   <tr>
@@ -41,10 +41,10 @@ My projects include a WordPress plugin, a server monitor and a desktop widget fo
       <a href="https://cyborgmachine.dev/projects/cyborgtasks?utm_source=github">Project page</a> · <a href="https://github.com/cyborgmachine/CyborgTasks-Releases">Download</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://cyborgmachine.dev/projects/realestate?utm_source=github"><img src="assets/project-realestate.png" width="400" alt="Realestate"></a>
-      <br><b>Realestate</b><br>
-      A demo apartment catalog for Kyiv with a Telegram bot that searches by text or voice.<br><br>
-      <a href="https://cyborgmachine.dev/projects/realestate?utm_source=github">Project page</a>
+      <a href="https://cyborgmachine.dev/projects/realestate?utm_source=github"><img src="assets/project-realestate.png" width="400" alt="Real Estate"></a>
+      <br><b>Real Estate</b><br>
+      Demo property search for five cities. Describe a home in the website chat or to a Telegram bot, by text or voice, and AI turns it into a search.<br><br>
+      <a href="https://cyborgmachine.dev/projects/realestate?utm_source=github">Project page</a> · <a href="https://realestate.cyborgmachine.dev/">Live demo</a>
     </td>
   </tr>
 </table>
